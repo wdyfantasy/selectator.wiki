@@ -1,0 +1,4 @@
+Welcome to the selectator wiki!
+这里是fork的FaroeMedia/selectator项目，一个jQuery的插件，用于select框可多选的优化和增强功能。
+其中有一个方法refresh，原项目说在其他脚本改变其值时调用此函数可刷新选择项内容。但这个改变只是在option的是否选中状态刷新，而在option有更新时是不可用的。
+原因是：原refresh方法调用的是内部的私有函数：regenerateChosenItems()，而这个方法只是刷新选中状态。如果option的内容都被改变了，则需要在此方法前调用regenerateOptions()函数，刷新选项。
